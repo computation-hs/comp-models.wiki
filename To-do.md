@@ -1,0 +1,22 @@
+The following is a rough draft of the features we want to include in our program:
+
+- [ ] DFAs, NFAs, eNFAs
+	- [ ] DFA
+	- [ ] NFA
+	- [ ] eNFA
+	- [ ] Logging functions
+- [ ] Automata transformation
+	- [ ] Powerset construction
+	- [ ] Epsilon closure
+	- [ ] DFA to NFA and eNFA
+- [ ] Regular expressions
+	- [x] Parser
+- [ ] Regular expressions transformation
+	- [ ] Regex to NFA
+- [ ] Automata reduction
+- [ ] Regex reduction
+- [ ] Turing Machines
+- [ ] Free-context grammars
+- [ ] Formas canónicas de las gramáticas
+- [ ] Pushdown automata
+- [ ] Grammar - pushdown transformation
