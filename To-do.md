@@ -17,6 +17,6 @@ The following is a rough draft of the features we want to include in our program
 - [ ] Regex reduction
 - [ ] Turing Machines
 - [ ] Free-context grammars
-- [ ] Formas canónicas de las gramáticas
+- [ ] Chomsky and Greibach normal forms
 - [ ] Pushdown automata
 - [ ] Grammar - pushdown transformation
