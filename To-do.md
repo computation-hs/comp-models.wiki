@@ -1,20 +1,25 @@
 The following is a rough draft of the features we want to include in our program:
 
 - [ ] DFAs, NFAs, eNFAs
-	- [ ] DFA
-	- [ ] NFA
+	- [x] DFA
+	- [x] NFA
 	- [ ] eNFA
 	- [ ] Logging functions
 - [ ] Automata transformation
 	- [ ] Powerset construction
 	- [ ] Epsilon closure
 	- [ ] DFA to NFA and eNFA
+	- [ ] Union, intersection, difference and complement
+	- [ ] Concatenation
+	- [ ] Product
+	- [ ] Reversal
+	- [ ] Homomorpism (?)
 - [ ] Regular expressions
 	- [x] Parser
 - [ ] Regular expressions transformation
 	- [ ] Regex to NFA
-- [ ] Automata reduction
-- [ ] Regex reduction
+- [ ] Automata reduction and equivalence
+- [ ] Regex reduction and equivalence
 - [ ] Turing Machines
 - [ ] Free-context grammars
 - [ ] Chomsky and Greibach normal forms
